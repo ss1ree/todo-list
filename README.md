@@ -22,11 +22,4 @@ python -m http.server 4173
 
 ## Публикация на GitHub Pages
 
-1. Создайте новый репозиторий на GitHub (например, `todo-list`).
-2. Загрузите файлы в ветку `main`:
-   ```bash
-   git remote add origin https://github.com/<ваш-логин>/todo-list.git
-   git push -u origin main
-   ```
-3. Откройте **Settings → Pages** в репозитории, выберите источник **Deploy from a branch**, ветку `main` и папку `/ (root)`.
-4. Через 1–2 минуты сайт будет доступен по адресу `https://<ваш-логин>.github.io/todo-list/`.
+Проект доступен по ссылке: https://ss1ree.github.io/todo-list/
